@@ -1,0 +1,258 @@
+ body{
+  background: black;
+  height: 3000px;
+  padding-top: 50px;
+ }
+ html{
+  scroll-behavior: smooth;
+ }
+ .logo{
+  width: 160px;
+  font-size: 50px;
+  color:rgb(251, 75, 26);
+ }
+ .header{
+  display: flex;
+  height: 120px;
+  background-color:black;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 2;
+ }
+ .left-section{
+  width: 100px;
+  margin-left: 100px;
+ }
+ .right-section{
+  width: 500px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-shrink: 0;
+  margin-right: 0;
+ }
+.link{
+  font-size: 26px;
+  color: white;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+}
+.link:hover{
+  color:rgb(251, 75, 26);
+}
+.home-grid{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  margin-bottom: 0;
+  z-index: 1;
+  min-height: 60vh;
+  scroll-margin-top: 120px;
+}
+.title{
+  color: white;
+  font-family: "Playfair", serif;
+  font-size: 70px;
+  margin-bottom: 0;
+  
+}
+.text{
+  font-size: 22px;
+  line-height: 28px;
+  color: white;
+  width: 500px;
+  color:rgb(251, 114, 76);
+
+  
+}
+.content{
+  margin-left: 180px;
+  margin-right: 100px;
+}
+.item1{
+  width: 400px;
+  border-radius: 35px;
+  object-fit: cover;
+
+}
+.btn{
+  background-color:rgb(250, 98, 56) ;
+  color: white;
+  font-size: 26px;
+  padding:12px 16px 12px 16px;
+  border-radius: 4px;
+  border: none;
+  margin-top: 10px;
+  cursor: pointer;
+}
+.about{
+  color: white;
+  display: inline-block;
+}
+.about-grid{
+  display: grid;
+  grid-template-columns: 400px 1fr;
+  align-items: center;
+  margin-left: 100px;
+  margin-top: 60px;
+  min-height: 60vh;
+  scroll-margin-top: 120px;
+}
+.item2{
+  width: 400px;
+  margin-top: 0;
+}
+.aboutus{
+  font-size: 30px;
+  font-weight: bold;
+ 
+  color:rgb(251, 114, 76);
+}
+.belief{
+ font-family: "Playfair", serif;
+ margin-bottom: 0;
+}
+.stats{
+  font-size:22px;
+  line-height: 34px;
+  margin-top: 0;
+}
+.item3{
+  width: 200px;
+  margin-top: 58px;
+  margin-left: 20px;
+  margin-bottom: 0;
+}
+.food-stats ,.cost{
+  color:rgb(251, 114, 76);
+  margin-left: 80px;
+  font-weight: bold;
+  font-family: "Playfair", serif;
+  font-size: 22px;
+}
+.cost{
+  margin-top: 0;
+}
+.food-stats{
+  margin-bottom: 0;
+}
+.sec{
+  margin-top: 100px;
+   scroll-margin-top: 120px;
+}
+.menu,.services{
+  color:rgb(251, 114, 76);
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 0;
+  margin-left: 640px;
+}
+.menu-head,.services-head{
+  color: white;
+  font-size: 34px;
+  margin-top: 0;
+  margin-left: 550px;
+  font-family: "Playfair", serif;
+}
+.menu-card{
+  width:250px;
+  height: 350px;
+  background-color: white;
+  border-radius:6px ;
+  position: relative;
+  cursor: pointer;
+}
+.cart{
+  width: 40px;
+  border-bottom-left-radius: 4px;
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+.menu-grid{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  margin-left: 40px;
+  z-index: 1;
+  margin-bottom: 150px;
+}
+#services{
+  scroll-margin-top: 120px;
+}
+.icon-flex{
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  cursor: pointer;
+  min-height: 100hv;
+}
+.delivery-icon{
+  width: 90px;
+  border-radius: 80px;
+
+}
+.shipping-icon{
+  width: 90px;
+  height: 90px;
+  border-radius: 50px;
+}
+.deleivered-icon{
+  width: 90px;
+  height: 90px;
+  border-radius: 80px;
+
+}
+.order{
+  color:rgb(251, 114, 76);
+  margin-left: 14px;
+  font-size: 20px;
+}
+.services-flex{
+  justify-content: center;
+  background-color: white;
+  padding-left: 440px;
+  padding-top: 80px;
+  padding-bottom: 80px;
+  margin-top: 200px;
+  margin-bottom: 200px;
+}
+.services-flex .btn{
+  margin-left: 180px;
+}
+.footer{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+ 
+}
+.footer a{
+  text-decoration: none;
+  color:rgb(172, 172, 254);
+  font-size: 20px;
+  font-family: arial;
+  line-height: 40px;
+}
+.footer a:hover{
+  padding-left: 20px;
+}
+.img{
+height: 30px;
+border-radius: 25px;
+
+}
+.logos{
+  height: 50px;
+  width:50px;
+  border: none;
+  background-color:rgb(251, 114, 76) ;
+  border-radius: 25px;
+  margin-left: 25px;
+  cursor: pointer;
+}
+.logos:hover{
+background-color:rgb(252, 75, 27) ;
+}
